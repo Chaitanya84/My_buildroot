@@ -1,0 +1,5 @@
+config BR2_PACKAGE_TEMP_SENSOR
+    bool "temp-sensor"
+    depends on BR2_LINUX_KERNEL
+    help
+      Example I2C temperature sensor kernel module.
